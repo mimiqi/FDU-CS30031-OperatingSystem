@@ -1,0 +1,27 @@
+
+xv6 kernel is booting
+
+hart 1 starting
+hart 2 starting
+init: starting sh
+$ fsinfo
+Total data blocks: 1953
+Free data blocks: 1005
+Total usable inodes: 199
+Free inodes: 175
+$ echo hello > fstest
+$ fsinfo
+Total data blocks: 1953
+Free data blocks: 1004
+Total usable inodes: 199
+Free inodes: 174
+$ rm fstest
+$ fsinfo
+Total data blocks: 1953
+Free data blocks: 1005
+Total usable inodes: 199
+Free inodes: 175
+$ fsinfo test
+fsinfo: PASS invalid pointer, allocation, unlink, last close
+$ QEMU: Terminated
+

@@ -1,0 +1,3 @@
+nmeta 67 (boot, super, log blocks 43, inode blocks 13, bitmap blocks 9) blocks 69933 total 70000
+balloc: first 8503 blocks have been allocated
+mkfs: PASS 8601607 bytes, 8401 data blocks, 8503 allocated blocks, two bitmap blocks verified

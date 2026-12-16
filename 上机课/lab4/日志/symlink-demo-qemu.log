@@ -1,0 +1,26 @@
+
+xv6 kernel is booting
+
+hart 2 starting
+hart 1 starting
+init: starting sh
+$ symlinkcheck
+symlinkcheck: basic ok (hello, inode 26)
+symlinkcheck: nofollow ok (a.txt, inode 27)
+symlinkcheck: chain ok (c.txt -> b.txt -> a.txt)
+symlinkcheck: dangling ok (create=0, open=-1)
+symlinkcheck: cycle ok (pair and self, open=-1)
+symlinkcheck: relative and absolute paths ok
+symlinkcheck: unlink ok (target survived)
+symlinkcheck: ALL TESTS PASSED
+$ symlinkcheck
+symlinkcheck: basic ok (hello, inode 26)
+symlinkcheck: nofollow ok (a.txt, inode 27)
+symlinkcheck: chain ok (c.txt -> b.txt -> a.txt)
+symlinkcheck: dangling ok (create=0, open=-1)
+symlinkcheck: cycle ok (pair and self, open=-1)
+symlinkcheck: relative and absolute paths ok
+symlinkcheck: unlink ok (target survived)
+symlinkcheck: ALL TESTS PASSED
+$ QEMU: Terminated
+

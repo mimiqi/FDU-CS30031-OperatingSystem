@@ -1,0 +1,20 @@
+
+xv6 kernel is booting
+
+hart 1 starting
+hart 2 starting
+init: starting sh
+$ bigcheck 11
+bigcheck: PASS 11 blocks
+$ bigcheck 12
+bigcheck: PASS 12 blocks
+$ bigcheck 15
+bigcheck: PASS 15 blocks
+$ bigcheck 267
+bigcheck: PASS 267 blocks
+$ bigcheck 268
+bigcheck: PASS 268 blocks
+$ bigcheck 3940
+bigcheck: PASS 3940 blocks
+$ QEMU: Terminated
+

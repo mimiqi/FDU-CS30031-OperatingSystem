@@ -1,0 +1,10 @@
+blocks  free_before  free_written  free_deleted  index  bitmap+types
+    11        68983         68972         68983      0  identical
+    12        68983         68970         68983      1  identical
+    15        68983         68967         68983      1  identical
+   267        68983         68715         68983      1  identical
+   268        68983         68712         68983      3  identical
+   523        68983         68457         68983      3  identical
+   524        68983         68455         68983      4  identical
+  3940        68983         65026         68983     17  identical
+ 65803        68983          2922         68983    258  identical
